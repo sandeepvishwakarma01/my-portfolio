@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sandeep Vishwakarma | Aspiring Data Analyst Portfolio</title>
+  <meta name="description" content="Professional portfolio of Sandeep Vishwakarma - Aspiring Data Analyst in India skilled in Python, SQL, Power BI, Excel, and Machine Learning. Turning raw data into actionable insights.">
+  <meta name="keywords" content="Sandeep Vishwakarma, Data Analyst, Portfolio, Python, SQL, Power BI, Tableau, Excel, Machine Learning, India">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Sandeep Vishwakarma | Aspiring Data Analyst">
+  <meta property="og:description" content="Turning Data into Insights. Explore featured analytics projects, live interactive dashboards, and technical skills.">
+  <meta property="og:image" content="sandeep_avatar.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Chart.js for Live Analytics Dashboard -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Animated Data Node Matrix -->
+  <canvas id="data-canvas"></canvas>
+
+  <!-- ===================================================================
+       NAVIGATION BAR
+       =================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-brand">
+        <div class="logo-badge">SV</div>
+        <span class="brand-text">Sandeep<span class="dot">.</span>Analytics</span>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#dashboard" class="nav-link">Live Dashboard</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="resume.html" target="_blank" class="btn btn-outline btn-sm">
+          <span>Resume 📄</span>
+        </a>
+        <a href="#contact" class="btn btn-primary btn-sm">
+          <span>Contact Me</span>
+        </a>
+        <button class="mobile-menu-btn" id="mobile-toggle" aria-label="Toggle navigation">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         1. HERO SECTION
+         =================================================================== -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-status-pill">
+            <span class="status-pulse-dot"></span>
+            <span>Open for Internships & Junior Data Analyst Roles</span>
+          </div>
+
+          <div class="hero-greeting">
+            <span>👋 Hello, Welcome to My Portfolio</span>
+          </div>
+
+          <h1 class="hero-name">
+            I'm <span class="gradient-text">Sandeep Vishwakarma</span>
+          </h1>
+
+          <div class="hero-role-heading">
+            <span>Aspiring Data Analyst</span>
+            <span class="hero-role-badge">Turning Data into Insights</span>
+          </div>
+
+          <p class="hero-bio">
+            Passionate about exploring complex datasets, finding hidden patterns, and building visual data narratives. Actively strengthening analytical skills across Python, SQL, Excel, and Power BI to support data-backed decision-making.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="resume.html" class="btn btn-secondary open-resume-btn">
+              <span>Download Resume</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <!-- Quick Metrics Bar -->
+          <div class="hero-quick-stats">
+            <div class="quick-stat-item">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">Analytics Projects</span>
+            </div>
+            <div class="quick-stat-item">
+              <span class="stat-number">12+</span>
+              <span class="stat-label">Core Tech Skills</span>
+            </div>
+            <div class="quick-stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Data-Driven Focus</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Prominent Genuine Profile Photo Showcase -->
+        <div class="hero-image-wrapper">
+          <div class="image-glow-ring"></div>
+
+          <!-- Floating Analytics Badges -->
+          <div class="floating-badge badge-top-left">
+            <div class="badge-icon">📊</div>
+            <div>
+              <div class="badge-text-title">EDA & Cleaning</div>
+              <div class="badge-text-subtitle">Pandas & NumPy</div>
+            </div>
+          </div>
+
+          <div class="floating-badge badge-bottom-right badge-purple">
+            <div class="badge-icon">⚡</div>
+            <div>
+              <div class="badge-text-title">SQL Queries</div>
+              <div class="badge-text-subtitle">Joins, CTEs & Aggregates</div>
+            </div>
+          </div>
+
+          <div class="photo-frame">
+            <div class="photo-inner">
+              <!-- Genuine personal photo preserved without modification -->
+              <img src="sandeep_avatar.jpg" alt="Sandeep Vishwakarma - Aspiring Data Analyst" class="profile-photo">
+              
+              <div class="photo-badge">
+                <div>
+                  <div class="photo-badge-name">Sandeep Vishwakarma</div>
+                  <div class="photo-badge-role">
+                    <span class="status-pulse-dot" style="width:6px; height:6px;"></span>
+                    <span>Aspiring Data Analyst</span>
+                  </div>
+                </div>
+                <div style="font-size: 1.1rem;">🇮🇳</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         2. ABOUT ME SECTION
+         =================================================================== -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">About Sandeep</span>
+          <h2 class="section-title">Transforming Raw Numbers into <span class="gradient-text">Actionable Insights</span></h2>
+          <p class="section-subtitle">Bridging data exploration, statistical analysis, and visual storytelling for business value.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left: Narrative & Meta Card -->
+          <div class="glass-card about-narrative-card">
+            <div>
+              <div class="editable-hint-pill">
+                <span>✏️ Editable Introduction Block</span>
+              </div>
+              <!-- Exact Required Introduction -->
+              <p class="about-intro-text" id="about-intro-p">
+                “I am Sandeep Vishwakarma, an aspiring Data Analyst passionate about data analysis, visualization, and solving real-world problems using data. I am developing my skills in Python, SQL, Excel, Power BI, and machine learning. My goal is to transform raw data into meaningful insights that support better decision-making.”
+              </p>
+
+              <p class="about-extended-text">
+                I believe that data is only as good as the decisions it empowers. Whether inspecting hospital admission patterns, investigating financial time series, or drafting optimized SQL queries, I focus on clean methodologies, data integrity, and clear visual communication.
+              </p>
+            </div>
+
+            <div class="about-meta-grid">
+              <div class="meta-item">
+                <span class="meta-label">Location</span>
+                <span class="meta-val">India 🇮🇳</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Current Goal</span>
+                <span class="meta-val">Data Analyst Internship</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Primary Stack</span>
+                <span class="meta-val">Python, SQL, Power BI</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Work Mode</span>
+                <span class="meta-val">Remote / On-Site</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Core Analytical Pillars -->
+          <div class="pillars-grid">
+            <div class="glass-card pillar-card">
+              <div class="pillar-icon-box">🧹</div>
+              <h3 class="pillar-title">Data Cleaning & Wrangling</h3>
+              <p class="pillar-desc">Handling missing attributes, parsing inconsistent timestamps, removing duplicate noise, and structuring robust data pipelines in Pandas.</p>
+            </div>
+
+            <div class="glass-card pillar-card">
+              <div class="pillar-icon-box">🔍</div>
+              <h3 class="pillar-title">Exploratory Data Analysis (EDA)</h3>
+              <p class="pillar-desc">Computing descriptive statistics, discovering distributions, identifying correlations, and detecting statistical anomalies in real-world records.</p>
+            </div>
+
+            <div class="glass-card pillar-card">
+              <div class="pillar-icon-box">📊</div>
+              <h3 class="pillar-title">Dashboard & BI Storytelling</h3>
+              <p class="pillar-desc">Building interactive Power BI models and Excel sheets with intuitive KPI cards, drill-downs, and visual trends for business decision-makers.</p>
+            </div>
+
+            <div class="glass-card pillar-card">
+              <div class="pillar-icon-box">💾</div>
+              <h3 class="pillar-title">Relational SQL Logic</h3>
+              <p class="pillar-desc">Writing performant SQL queries using Common Table Expressions (CTEs), multi-table joins, and analytical window functions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. TECHNICAL SKILLS SECTION
+         =================================================================== -->
+    <section class="skills-section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag purple">Skillset & Tools</span>
+          <h2 class="section-title">Data Analytics <span class="purple-gradient-text">Core Toolkit</span></h2>
+          <p class="section-subtitle">Categorized competencies across data manipulation, database querying, BI dashboards, and machine learning foundations.</p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="skills-filter-nav">
+          <button class="skill-tab-btn active" data-filter="all">All Skills (12)</button>
+          <button class="skill-tab-btn" data-filter="programming">Programming & Data</button>
+          <button class="skill-tab-btn" data-filter="bi">BI & Visualization</button>
+          <button class="skill-tab-btn" data-filter="analytical">Core Analytics</button>
+        </div>
+
+        <!-- Skills Grid with All 12 Requested Skills -->
+        <div class="skills-grid" id="skills-container">
+
+          <!-- 1. Python -->
+          <div class="glass-card skill-card" data-category="programming">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper">🐍</div>
+              <span class="skill-tag-pill tag-proficient">Active Practice</span>
+            </div>
+            <div>
+              <h3 class="skill-name">Python</h3>
+              <p class="skill-desc">Core scripting language for data manipulation, automated scraping, statistical calculations, and analytical workflows.</p>
+            </div>
+            <div class="skill-footer">
+              <span class="skill-status-tag"><span class="status-dot-sm"></span> Practical Focus</span>
+              <span>Scripting & Logic</span>
+            </div>
+          </div>
+
+          <!-- 2. SQL -->
+          <div class="glass-card skill-card" data-category="programming">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper">🗄️</div>
+              <span class="skill-tag-pill tag-proficient">Proficient</span>
+            </div>
+            <div>
+              <h3 class="skill-name">SQL</h3>
+              <p class="skill-desc">Writing complex queries with JOINs, aggregations, GROUP BY, subqueries, and Common Table Expressions (CTEs).</p>
+            </div>
+            <div class="skill-footer">
+              <span class="skill-status-tag"><span class="status-dot-sm"></span> RDBMS Focus</span>
+              <span>MySQL / Relational</span>
+            </div>
+          </div>
+
+          <!-- 3. Microsoft Excel -->
+          <div class="glass-card skill-card" data-category="bi">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper">📈</div>
+              <span class="skill-tag-pill tag-proficient">Proficient</span>
+            </div>
+            <div>
+              <h3 class="skill-name">Microsoft Excel</h3>
+              <p class="skill-desc">Pivot tables, VLOOKUP/XLOOKUP, nested conditional logic, financial summaries, and executive chart dashboards.</p>
+            </div>
+            <div class="skill-footer">
+              <span class="skill-status-tag"><span class="status-dot-sm"></span> Spreadsheet Analytics</span>
+              <span>Formulas & Pivots</span>
+            </div>
+          </div>
+
+          <!-- 4. Power BI -->
+          <div class="glass-card skill-card purple" data-category="bi">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper">📊</div>
+              <span class="skill-tag-pill tag-active">Active Learning</span>
+            </div>
+            <div>
+              <h3 class="skill-name">Power BI</h3>
+              <p class="skill-desc">Designing interactive business intelligence dashboards, star-schema data modeling, and baseline DAX calculations.</p>
+            </div>
+            <div class="skill-footer">
+              <span class="skill-status-tag"><span class="status-dot-sm" style="background:#a855f7;"></span> BI Dashboard</span>
+              <span>DAX & Visuals</span>
+            </div>
+          </div>
+
+          <!-- 5. Pandas -->
+          <div class="glass-card skill-card" data-category="programming">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper">🐼</div>
+              <span class="skill-tag-pill tag-proficient">Practical</span>
+            </div>
+            <div>
+              <h3 class="skill-name">Pandas</h3>
+              <p class="skill-desc">DataFrame operations, group-by summaries, missing value handling, datetime indexing, and series merging.</p>
+            </div>
+            <div class="skill-footer">
+              <span class="skill-status-tag"><span class="status-dot-sm"></span> Data Wrangling</span>
+              <span>DataFrames</span>
+            </div>
+          </div>
+
+          <!-- 6. NumPy -->
+          <div class="glass-card skill-card" data-category="programming">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper">🔢</div>
+              <span class="skill-tag-pill tag-proficient">Practical</span>
+            </div>
+            <div>
+              <h3 class="skill-name">NumPy</h3>
+              <p class="skill-desc">Multi-dimensional array computations, vectorization, mathematical aggregations, and numerical indexing.</p>
+            </div>
+            <div class="skill-footer">
+              <span class="skill-status-tag"><span class="status-dot-sm"></span> Numerical Computing</span>
+              <span>Arrays & Math</span>
+            </div>
+          </div>
+
+          <!-- 7. Matplotlib -->
+          <div class="glass-card skill-card" data-category="bi">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper">📉</div>
+              <span class="skill-tag-pill tag-proficient">Practical</span>
+            </div>
+            <div>
+              <h3 class="skill-name">Matplotlib</h3>
+              <p class="skill-desc">Crafting publication-quality line charts, bar plots, histograms, scatter plots, and custom subplots for EDA.</p>
+            </div>
+            <div class="skill-footer">
+              <span class="skill-status-tag"><span class="status-dot-sm"></span> Plotting</span>
+              <span>Charts & Subplots</span>
+            </div>
+          </div>
+
+          <!-- 8. Seaborn -->
+          <div class="glass-card skill-card purple" data-category="bi">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper">🎨</div>
+              <span class="skill-tag-pill tag-proficient">Practical</span>
+            </div>
+            <div>
+              <h3 class="skill-name">Seaborn</h3>
+              <p class="skill-desc">Statistical heatmaps, distribution plots, pairplots, and correlation matrices for deep dataset pattern discovery.</p>
+            </div>
+            <div class="skill-footer">
+              <span class="skill-status-tag"><span class="status-dot-sm" style="background:#a855f7;"></span> Statistical Visuals</span>
+              <span>Heatmaps & Dist</span>
+            </div>
+          </div>
+
+          <!-- 9. Machine Learning -->
+          <div class="glass-card skill-card purple" data-category="analytical">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper">🤖</div>
+              <span class="skill-tag-pill tag-active">Active Learning</span>
+            </div>
+            <div>
+              <h3 class="skill-name">Machine Learning</h3>
+              <p class="skill-desc">Supervised regression concepts, classification basics, train-test evaluation splits, and performance metrics (MAE, RMSE).</p>
+            </div>
+            <div class="skill-footer">
+              <span class="skill-status-tag"><span class="status-dot-sm" style="background:#a855f7;"></span> Predictive Models</span>
+              <span>Scikit-Learn Basics</span>
+            </div>
+          </div>
+
+          <!-- 10. Data Cleaning -->
+          <div class="glass-card skill-card" data-category="analytical">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper">🧼</div>
+              <span class="skill-tag-pill tag-core">Core Capability</span>
+            </div>
+            <div>
+              <h3 class="skill-name">Data Cleaning</h3>
+              <p class="skill-desc">Identifying null patterns, data type conversion, outlier filtering, text parsing, and ensuring data schema readiness.</p>
+            </div>
+            <div class="skill-footer">
+              <span class="skill-status-tag"><span class="status-dot-sm"></span> Data Quality</span>
+              <span>Integrity & Schema</span>
+            </div>
+          </div>
+
+          <!-- 11. Data Visualization -->
+          <div class="glass-card skill-card" data-category="analytical">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper">💡</div>
+              <span class="skill-tag-pill tag-core">Core Capability</span>
+            </div>
+            <div>
+              <h3 class="skill-name">Data Visualization</h3>
+              <p class="skill-desc">Selecting optimal visual encodings, designing readable KPI layouts, and communicating actionable findings clearly.</p>
+            </div>
+            <div class="skill-footer">
+              <span class="skill-status-tag"><span class="status-dot-sm"></span> Storytelling</span>
+              <span>Insights Communication</span>
+            </div>
+          </div>
+
+          <!-- 12. Exploratory Data Analysis (EDA) -->
+          <div class="glass-card skill-card purple" data-category="analytical">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper">🔎</div>
+              <span class="skill-tag-pill tag-core">Core Capability</span>
+            </div>
+            <div>
+              <h3 class="skill-name">Exploratory Data Analysis (EDA)</h3>
+              <p class="skill-desc">Formulating analytical hypotheses, summary distributions, variance checks, and answering key business questions.</p>
+            </div>
+            <div class="skill-footer">
+              <span class="skill-status-tag"><span class="status-dot-sm" style="background:#a855f7;"></span> Analytical Thinking</span>
+              <span>Hypothesis & Insights</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. PROJECTS SECTION
+         =================================================================== -->
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Featured Work</span>
+          <h2 class="section-title">Analytical Case Studies & <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">Real-world data scenarios focusing on healthcare operations, market prediction, retail sales, and relational queries.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1: Hospital Data Analysis -->
+          <div class="glass-card project-card">
+            <div class="project-preview-box">
+              <div class="preview-code-block">
+                <span class="comment"># Hospital Inpatient Stay & Bed Occupancy</span><br>
+                df[<span class="string">'LOS_Days'</span>] = (df[<span class="string">'Discharge'</span>] - df[<span class="string">'Admit'</span>]).dt.days<br>
+                avg_alos = df.<span class="func">groupby</span>(<span class="string">'Dept'</span>)[<span class="string">'LOS_Days'</span>].<span class="func">mean</span>()<br>
+                <span class="keyword">print</span>(f<span class="string">"Analyzed {len(df)} patient encounters"</span>)
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-status-row">
+                <span class="project-badge badge-active">In Progress • Active Analysis</span>
+                <span class="project-id-tag">PROJ-01</span>
+              </div>
+
+              <h3 class="project-title">Hospital Data Analysis</h3>
+              <p class="project-description">
+                Comprehensive data exploration of hospital and patient records to identify length of stay (ALOS) patterns, seasonal intake bottlenecks, and departmental occupancy factors.
+              </p>
+
+              <ul class="project-highlights">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Performed systematic data cleaning, handling null clinical values and dates.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Identified emergency room intake peak hours and weekend variance.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Visualized patient age group distributions vs. readmission frequency.</span>
+                </li>
+              </ul>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Pandas</span>
+                <span class="tech-tag">NumPy</span>
+                <span class="tech-tag">Matplotlib</span>
+                <span class="tech-tag">EDA</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm open-project-btn" data-project="hospital">
+                  <span>View Details</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </button>
+                <a href="https://github.com/your-username/hospital-data-analysis" target="_blank" class="btn btn-outline btn-sm github-link-anchor" title="Editable GitHub link">
+                  <span>GitHub Repo</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Stock Price Prediction -->
+          <div class="glass-card project-card">
+            <div class="project-preview-box">
+              <div class="preview-chart-mock">
+                <div class="mock-bar" style="height: 45%;"></div>
+                <div class="mock-bar" style="height: 60%;"></div>
+                <div class="mock-bar" style="height: 52%;"></div>
+                <div class="mock-bar purple" style="height: 75%;"></div>
+                <div class="mock-bar purple" style="height: 85%;"></div>
+                <div class="mock-bar" style="height: 68%;"></div>
+                <div class="mock-bar purple" style="height: 92%;"></div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-status-row">
+                <span class="project-badge badge-in-progress">In Progress • ML Modeling</span>
+                <span class="project-id-tag">PROJ-02</span>
+              </div>
+
+              <h3 class="project-title">Stock Price Prediction</h3>
+              <p class="project-description">
+                Time-series analysis of historical stock market equities. Engineered technical indicators (SMA, EMA, Volatility) and evaluated baseline predictive machine learning regressions.
+              </p>
+
+              <ul class="project-highlights">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Calculated 20-day & 50-day rolling moving averages to smooth price trends.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Explored machine learning regression models for baseline price forecasts.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Visualized historical volatility bands and predicted vs. actual trends.</span>
+                </li>
+              </ul>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Pandas</span>
+                <span class="tech-tag">NumPy</span>
+                <span class="tech-tag">Machine Learning</span>
+                <span class="tech-tag">Time Series</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm open-project-btn" data-project="stock">
+                  <span>View Details</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </button>
+                <a href="https://github.com/sandeepvishwakarma01" target="_blank" class="btn btn-outline btn-sm github-link-anchor">
+                  <span>GitHub Repo</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Sales Data Analysis Dashboard -->
+          <div class="glass-card project-card">
+            <div class="project-preview-box">
+              <div style="display: flex; gap: 12px; align-items: center; justify-content: space-around;">
+                <div style="background: rgba(15,23,42,0.9); padding: 10px 14px; border-radius: 6px; border: 1px solid rgba(6,182,212,0.3); text-align: center;">
+                  <span style="font-size: 0.7rem; color: #94a3b8; display: block;">MoM GROWTH</span>
+                  <span style="color: #34d399; font-weight: 800; font-family: var(--font-mono); font-size: 1.1rem;">+18.4%</span>
+                </div>
+                <div style="background: rgba(15,23,42,0.9); padding: 10px 14px; border-radius: 6px; border: 1px solid rgba(139,92,246,0.3); text-align: center;">
+                  <span style="font-size: 0.7rem; color: #94a3b8; display: block;">AVG MARGIN</span>
+                  <span style="color: #c084fc; font-weight: 800; font-family: var(--font-mono); font-size: 1.1rem;">34.2%</span>
+                </div>
+                <div style="background: rgba(15,23,42,0.9); padding: 10px 14px; border-radius: 6px; border: 1px solid rgba(56,189,248,0.3); text-align: center;">
+                  <span style="font-size: 0.7rem; color: #94a3b8; display: block;">REPEAT RATE</span>
+                  <span style="color: #38bdf8; font-weight: 800; font-family: var(--font-mono); font-size: 1.1rem;">62.8%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-status-row">
+                <span class="project-badge badge-showcase">Interactive Showcase • BI</span>
+                <span class="project-id-tag">PROJ-03</span>
+              </div>
+
+              <h3 class="project-title">Sales Data Analysis Dashboard</h3>
+              <p class="project-description">
+                Interactive executive sales dashboard analyzing transactional performance, regional revenue variance, profit margins, and category contribution.
+              </p>
+
+              <ul class="project-highlights">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Consolidated multi-sheet transaction data into a unified star-schema model.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Built dynamic Power BI visuals with drill-down filters and custom DAX measures.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Uncovered high-margin product opportunities to guide commercial pricing.</span>
+                </li>
+              </ul>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">Microsoft Excel</span>
+                <span class="tech-tag">Power BI</span>
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">Data Modeling</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm open-project-btn" data-project="sales">
+                  <span>View Details</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </button>
+                <a href="https://github.com/sandeepvishwakarma01/sales-data-analysis-dashboard" target="_blank" class="btn btn-outline btn-sm github-link-anchor">
+                  <span>GitHub Repo</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: SQL Data Analysis -->
+          <div class="glass-card project-card">
+            <div class="project-preview-box">
+              <div class="preview-code-block">
+                <span class="keyword">WITH</span> CustomerCohorts <span class="keyword">AS</span> (<br>
+                &nbsp;&nbsp;<span class="keyword">SELECT</span> user_id, <span class="func">MIN</span>(order_date) <span class="keyword">AS</span> cohort<br>
+                &nbsp;&nbsp;<span class="keyword">FROM</span> orders <span class="keyword">GROUP BY</span> user_id<br>
+                )<br>
+                <span class="keyword">SELECT</span> cohort, <span class="func">COUNT</span>(DISTINCT user_id) <span class="keyword">FROM</span> ...
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-status-row">
+                <span class="project-badge badge-active">Queries Showcase • Completed</span>
+                <span class="project-id-tag">PROJ-04</span>
+              </div>
+
+              <h3 class="project-title">SQL Data Analysis Suite</h3>
+              <p class="project-description">
+                Comprehensive repository of analytical SQL queries targeting complex business questions: customer retention, cohort analysis, and sales funnel drop-offs.
+              </p>
+
+              <ul class="project-highlights">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Wrote advanced multi-table joins (INNER, LEFT, SELF) across normalized schemas.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Engineered reusable Common Table Expressions (CTEs) and nested subqueries.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Applied analytical window functions (ROW_NUMBER, DENSE_RANK, SUM OVER PARTITION).</span>
+                </li>
+              </ul>
+
+              <div class="project-tech-tags">
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">RDBMS</span>
+                <span class="tech-tag">Window Functions</span>
+                <span class="tech-tag">CTEs</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm open-project-btn" data-project="sql">
+                  <span>View Details</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </button>
+                <a href="https://github.com/your-username/sql-data-analysis" target="_blank" class="btn btn-outline btn-sm github-link-anchor">
+                  <span>GitHub Repo</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. INTERACTIVE ANALYTICS DASHBOARD
+         =================================================================== -->
+    <section class="dashboard-section" id="dashboard">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag purple">Live Demo Preview</span>
+          <h2 class="section-title">Interactive Analytics <span class="purple-gradient-text">Dashboard</span></h2>
+          <p class="section-subtitle">A live dashboard demonstration showcasing dynamic chart filtering, responsive KPI cards, and visual metric breakdown.</p>
+        </div>
+
+        <div class="dashboard-preview-wrapper">
+          <!-- Transparent Sample / Illustrative Data Notice -->
+          <div class="dashboard-disclaimer-banner">
+            <div>
+              <strong>ℹ️ Note for Recruiters:</strong> This preview uses simulated sample/illustrative data to demonstrate front-end dashboard interactivity and chart synchronization.
+            </div>
+            <span style="font-family: var(--font-mono); font-size: 0.78rem;">Status: Demo Live</span>
+          </div>
+
+          <!-- Toolbar & Filter Controls -->
+          <div class="dashboard-toolbar">
+            <div class="dashboard-title-group">
+              <h3>Enterprise Analytics Overview</h3>
+              <p>Filter by timeline and metric to observe instant chart reactivity</p>
+            </div>
+
+            <div class="filter-controls-group">
+              <span style="font-size: 0.78rem; color: var(--text-subtle); text-transform: uppercase; font-weight: 600;">Timeframe:</span>
+              <button class="filter-btn filter-time-btn active" data-period="last6m">Last 6 Months</button>
+              <button class="filter-btn filter-time-btn" data-period="q1q2">Q1 - Q2</button>
+              <button class="filter-btn filter-time-btn" data-period="fullYear">Full Year View</button>
+
+              <span style="font-size: 0.78rem; color: var(--text-subtle); text-transform: uppercase; font-weight: 600; margin-left: 10px;">Metric:</span>
+              <button class="filter-btn filter-metric-btn active" data-metric="revenue">Revenue ($)</button>
+              <button class="filter-btn filter-metric-btn" data-metric="volume">Volume (Orders)</button>
+            </div>
+          </div>
+
+          <!-- Dynamic KPI Cards -->
+          <div class="kpi-cards-grid">
+            <div class="kpi-card">
+              <div class="kpi-header">
+                <span class="kpi-title">Total Revenue</span>
+                <span class="kpi-icon">💰</span>
+              </div>
+              <div class="kpi-value" id="kpi-revenue">$141.4K</div>
+              <div class="kpi-trend trend-up">
+                <span>↑ +14.2%</span>
+                <span style="color: var(--text-subtle); font-weight: 400;">vs prior period</span>
+              </div>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-header">
+                <span class="kpi-title">Transactions</span>
+                <span class="kpi-icon">📦</span>
+              </div>
+              <div class="kpi-value" id="kpi-orders">1,825</div>
+              <div class="kpi-trend trend-up">
+                <span>↑ +9.8%</span>
+                <span style="color: var(--text-subtle); font-weight: 400;">order volume</span>
+              </div>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-header">
+                <span class="kpi-title">Avg. Ticket Size</span>
+                <span class="kpi-icon">🏷️</span>
+              </div>
+              <div class="kpi-value" id="kpi-aov">$77.48</div>
+              <div class="kpi-trend trend-neutral">
+                <span>Stable</span>
+                <span style="color: var(--text-subtle); font-weight: 400;">per customer</span>
+              </div>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-header">
+                <span class="kpi-title">Data Health Score</span>
+                <span class="kpi-icon">✅</span>
+              </div>
+              <div class="kpi-value" id="kpi-health" style="color: #34d399;">99.8%</div>
+              <div class="kpi-trend trend-up">
+                <span>Zero null errors</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Synchronized Charts -->
+          <div class="charts-grid">
+            <div class="chart-card">
+              <div class="chart-card-header">
+                <h4 class="chart-card-title">Monthly Trend & Velocity Analysis</h4>
+                <span style="font-size: 0.75rem; color: var(--accent-cyan); font-family: var(--font-mono);">Interactive Chart.js</span>
+              </div>
+              <div class="chart-canvas-container">
+                <canvas id="revenueTrendChart"></canvas>
+              </div>
+            </div>
+
+            <div class="chart-card">
+              <div class="chart-card-header">
+                <h4 class="chart-card-title">Domain / Category Share</h4>
+                <span style="font-size: 0.75rem; color: var(--accent-purple-light); font-family: var(--font-mono);">Proportions</span>
+              </div>
+              <div class="chart-canvas-container">
+                <canvas id="categoryDonutChart"></canvas>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. EDUCATION SECTION
+         =================================================================== -->
+    <section class="education-section" id="education">
+      <div class="container education-wrapper">
+        <div class="section-header">
+          <span class="section-tag">Academic Background</span>
+          <h2 class="section-title">Education & <span class="gradient-text">Qualifications</span></h2>
+          <p class="section-subtitle">Structured academic foundation in engineering and computing principles.</p>
+        </div>
+
+        <div class="education-timeline">
+          <!-- Primary Degree Timeline Item -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="glass-card education-card">
+              <div class="edu-header-row">
+                <div>
+                  <h3 class="edu-degree" id="edu-degree-title">Bachelor of Technology (B.Tech)</h3>
+                  <div class="edu-institution" id="edu-college-name">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+                    <span>School of Management Sciences (SMS), Lucknow</span>
+                  </div>
+                  <div class="edu-branch" id="edu-branch-name">
+                    Branch: Computer Science & Engineering
+                  </div>
+                </div>
+                <span class="edu-year-badge" id="edu-year-val">2025 – 2028 (Expected)</span>
+              </div>
+
+              <p style="color: var(--text-muted); font-size: 0.92rem; line-height: 1.6;">
+                Focused on computer science fundamentals with core emphasis on database architectures, programming principles, and statistical analytical methods.
+              </p>
+
+              <div class="edu-highlights">
+                <span class="edu-highlight-pill">Database Management Systems (DBMS)</span>
+                <span class="edu-highlight-pill">Data Structures & Algorithms</span>
+                <span class="edu-highlight-pill">Python Programming</span>
+                <span class="edu-highlight-pill">Applied Mathematics & Statistics</span>
+              </div>
+
+              <!-- Clear note indicating editable fields -->
+              <div class="edu-editable-callout">
+                <span>ℹ️</span>
+                <span><strong>Editable Section:</strong> You can quickly customize your College, Degree, Branch, and Year in the HTML or use the quick customizer button at the bottom-right.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. CONTACT SECTION
+         =================================================================== -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag purple">Get in Touch</span>
+          <h2 class="section-title">Let's Connect & <span class="purple-gradient-text">Collaborate</span></h2>
+          <p class="section-subtitle">Interested in discussing an internship, junior data analyst role, or collaborative project? I'd love to hear from you.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Card -->
+          <div class="glass-card contact-info-card">
+            <div>
+              <h3 style="font-family: var(--font-heading); font-size: 1.4rem; color: #ffffff; margin-bottom: 12px;">Contact Information</h3>
+              <p class="contact-intro">
+                I am actively seeking Data Analyst opportunities across India (both remote and on-site). Feel free to reach out via email or connect with me on GitHub and LinkedIn.
+              </p>
+
+              <div class="contact-methods-list">
+                <div class="contact-method-item">
+                  <div class="contact-method-icon">📍</div>
+                  <div>
+                    <span class="contact-method-label">Location</span>
+                    <span class="contact-method-val">India (Open to Relocation / Remote)</span>
+                  </div>
+                </div>
+
+                <div class="contact-method-item">
+                  <div class="contact-method-icon">✉️</div>
+                  <div>
+                    <span class="contact-method-label">Email Address</span>
+                    <a href="mailto:sandeepvishwakarma961682@gmail.com" class="contact-method-val contact-email-text">sandeepvishwakarma961682@gmail.com</a>
+                  </div>
+                </div>
+
+                <div class="contact-method-item">
+                  <div class="contact-method-icon">💼</div>
+                  <div>
+                    <span class="contact-method-label">Professional Role</span>
+                    <span class="contact-method-val">Aspiring Data Analyst</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+              
+            <div>
+              <span class="contact-method-label" style="margin-bottom: 12px; display: block;">Connect on Social Platforms:</span>
+              <div class="social-links-row">
+                <a href="https://github.com/sandeepvishwakarma01" target="_blank" rel="noopener" class="social-icon-btn github-profile-link" title="GitHub">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/sandeep-vishwakarma-639830328/" target="_blank" rel="noopener" class="social-icon-btn" title="LinkedIn">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                </a>
+                <button id="copy-email-btn" class="social-icon-btn" data-email="sandeepvishwakarma961682@gmail.com" title="Copy Email to Clipboard">
+                  📋
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="glass-card contact-form-card">
+            <h3 style="font-family: var(--font-heading); font-size: 1.4rem; color: #ffffff; margin-bottom: 20px;">Send a Direct Message</h3>
+
+            <form id="contact-form">
+              <div class="form-group">
+                <label for="form-name" class="form-label">Your Name</label>
+                <input type="text" id="form-name" class="form-input" placeholder="e.g. Rahul Sharma" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-email" class="form-label">Your Email</label>
+                <input type="email" id="form-email" class="form-input" placeholder="e.g. rahul@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-subject" class="form-label">Subject</label>
+                <input type="text" id="form-subject" class="form-input" placeholder="Data Analyst Internship / Inquiry">
+              </div>
+
+              <div class="form-group">
+                <label for="form-message" class="form-label">Message</label>
+                <textarea id="form-message" class="form-textarea" placeholder="Hello Sandeep, I reviewed your data analyst portfolio and would like to connect..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <span>Send Message</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================
+       FOOTER
+       =================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#hero" class="nav-brand">
+          <div class="logo-badge">SV</div>
+          <span class="brand-text">Sandeep Vishwakarma</span>
+        </a>
+
+        <div style="display: flex; gap: 24px; flex-wrap: wrap;">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#dashboard" class="nav-link">Dashboard</a>
+          <a href="#education" class="nav-link">Education</a>
+          <a href="resume.html" target="_blank" class="nav-link">Resume PDF</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          © 2026 Sandeep Vishwakarma. All Rights Reserved. Built with HTML5, CSS3, & Chart.js.
+        </div>
+        <div style="color: var(--accent-cyan-light); font-weight: 500;">
+          Aspiring Data Analyst • Turning Data into Insights
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================
+       PROJECT DETAILS MODAL
+       =================================================================== -->
+  <div class="modal-overlay" id="project-modal">
+    <div class="modal-container">
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">✕</button>
+      <div id="modal-body-content">
+        <!-- Dynamically injected by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================
+       RESUME VIEWER MODAL
+       =================================================================== -->
+  <div class="modal-overlay" id="resume-modal">
+    <div class="modal-container" style="max-width: 900px; height: 85vh;">
+      <button class="modal-close-btn" id="resume-close-btn" aria-label="Close resume modal">✕</button>
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+        <h3 style="color: #ffffff; font-family: var(--font-heading);">Resume Preview - Sandeep Vishwakarma</h3>
+        <a href="resume.html" target="_blank" class="btn btn-primary btn-sm">Open Printable PDF</a>
+      </div>
+      <iframe src="resume.html" style="width: 100%; height: calc(100% - 60px); border: 1px solid var(--border-subtle); border-radius: 8px; background: #ffffff;"></iframe>
+    </div>
+  </div>
+
+  <!-- ===================================================================
+       QUICK PROFILE CUSTOMIZER (FOR SANDEEP'S EASY EDITING)
+       =================================================================== -->
+  <button class="customizer-trigger-btn" id="customizer-toggle" title="Customize Your Links and Details">
+    <span>⚙️ Quick Edit Info</span>
+  </button>
+
+  <aside class="customizer-drawer" id="customizer-drawer">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+      <h3 style="color: #ffffff; font-family: var(--font-heading); font-size: 1.2rem;">Quick Info Editor</h3>
+      <button id="customizer-close" style="background: none; border: none; color: #94a3b8; font-size: 1.2rem; cursor: pointer;">✕</button>
+    </div>
+
+    <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 20px;">
+      Update your contact email, GitHub URL, or college details here to see them update live on the page!
+    </p>
+
+    <div class="form-group">
+      <label class="form-label">Your Email</label>
+      <input type="email" id="cust-email" class="form-input" value="sandeepvishwakarma@example.com">
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">GitHub Profile URL</label>
+      <input type="url" id="cust-github" class="form-input" value="https://github.com/sandeepvishwakarma01">
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">College / University</label>
+      <input type="text" id="cust-college" class="form-input" value="School of Management Sciences (SMS), Lucknow">
+    </div>
+
+    <button id="apply-custom-btn" class="btn btn-primary" style="width: 100%; margin-top: 10px;">
+      <span>Apply Live Updates</span>
+    </button>
+  </aside>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>

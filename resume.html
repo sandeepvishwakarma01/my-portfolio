@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume - Sandeep Vishwakarma | Aspiring Data Analyst</title>
+  <meta name="description" content="Resume of Sandeep Vishwakarma - Aspiring Data Analyst skilled in Python, SQL, Excel, Power BI, and Machine Learning.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0284c7;
+      --primary-dark: #0369a1;
+      --text-dark: #0f172a;
+      --text-body: #334155;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --bg-subtle: #f8fafc;
+      --font-main: 'Plus Jakarta Sans', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-main);
+      color: var(--text-body);
+      background: #f1f5f9;
+      line-height: 1.5;
+      padding: 30px 16px;
+    }
+
+    .resume-wrapper {
+      max-width: 850px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 44px 50px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08);
+      position: relative;
+    }
+
+    /* Print & Action Bar */
+    .action-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .btn-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 18px;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s;
+    }
+
+    .btn-print {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-print:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-back {
+      background: #e2e8f0;
+      color: var(--text-dark);
+    }
+
+    /* Header */
+    .resume-header {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 24px;
+    }
+
+    .resume-avatar {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 20%;
+      border: 3px solid var(--primary);
+      flex-shrink: 0;
+    }
+
+    .header-details h1 {
+      font-size: 1.95rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      letter-spacing: -0.02em;
+      margin-bottom: 4px;
+    }
+
+    .header-role {
+      font-size: 1.05rem;
+      color: var(--primary);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .contact-links span, .contact-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .contact-links a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    /* Sections */
+    .resume-section {
+      margin-bottom: 24px;
+    }
+
+    .section-heading {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      border-bottom: 1.5px solid var(--border);
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .summary-text {
+      font-size: 0.92rem;
+      color: var(--text-body);
+      line-height: 1.65;
+    }
+
+    /* Skills Grid */
+    .skills-table {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 10px 16px;
+      font-size: 0.88rem;
+    }
+
+    .skills-category {
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .skills-list {
+      color: var(--text-body);
+    }
+
+    /* Experience / Projects */
+    .item-block {
+      margin-bottom: 18px;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 4px;
+      flex-wrap: wrap;
+    }
+
+    .item-title {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--text-dark);
+    }
+
+    .item-tech {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--primary);
+      margin-left: 6px;
+    }
+
+    .item-date {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .item-bullets {
+      list-style-type: disc;
+      padding-left: 20px;
+      font-size: 0.88rem;
+      color: var(--text-body);
+      line-height: 1.55;
+    }
+
+    .item-bullets li {
+      margin-bottom: 4px;
+    }
+
+    /* Education */
+    .edu-block {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 12px;
+    }
+
+    .edu-degree {
+      font-weight: 700;
+      color: var(--text-dark);
+      font-size: 0.95rem;
+    }
+
+    .edu-school {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .edu-year {
+      font-size: 0.85rem;
+      color: var(--primary);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* Print Stylesheet */
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .resume-wrapper {
+        box-shadow: none;
+        padding: 0;
+        max-width: 100%;
+      }
+      .action-bar {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="resume-wrapper">
+    <!-- Non-printed Top Action Bar -->
+    <div class="action-bar">
+      <a href="index.html" class="btn-action btn-back">← Back to Portfolio</a>
+      <button onclick="window.print()" class="btn-action btn-print">🖨️ Print / Save as PDF</button>
+    </div>
+
+    <!-- Header with Genuine Photo -->
+    <header class="resume-header">
+      <img src="sandeep_avatar.jpg" alt="Sandeep Vishwakarma" class="resume-avatar">
+      <div class="header-details">
+        <h1>Sandeep Vishwakarma</h1>
+        <div class="header-role">Aspiring Data Analyst | Turning Data into Insights</div>
+        <div class="contact-links">
+          <span>📍 India</span>
+          <span>✉️ <a href="mailto:sandeepvishwakarma961682@gmail.com">sandeepvishwakarma961682@gmail.com</a></span>
+          <span>💻 <a href="https://github.com/sandeepvishwakarma01" target="_blank" rel="noopener">GitHub Profile</a></span>
+            <span>💼 <a href="https://www.linkedin.com/in/sandeep-vishwakarma-639830328/" target="_blank" rel="noopener">LinkedIn Profile</a></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Professional Summary -->
+    <section class="resume-section">
+      <h2 class="section-heading">Professional Summary</h2>
+      <p class="summary-text">
+        I am Sandeep Vishwakarma, an aspiring Data Analyst passionate about data analysis, visualization, and solving real-world problems using data. Developing strong proficiencies in Python, SQL, Microsoft Excel, Power BI, and machine learning fundamentals. Driven to clean complex datasets, conduct structured exploratory data analysis, and engineer insightful analytical dashboards that empower strategic decision-making.
+      </p>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="resume-section">
+      <h2 class="section-heading">Technical Skills</h2>
+      <div class="skills-table">
+        <div class="skills-category">Programming & DBs:</div>
+        <div class="skills-list">Python, SQL, MySQL, Database Normalization</div>
+
+        <div class="skills-category">Data Science Libraries:</div>
+        <div class="skills-list">Pandas, NumPy, Matplotlib, Seaborn, Scikit-Learn</div>
+
+        <div class="skills-category">BI & Visualization:</div>
+        <div class="skills-list">Microsoft Excel (Formulas, Pivot Tables, Charts), Power BI (DAX, Data Modeling)</div>
+
+        <div class="skills-category">Analytical Core:</div>
+        <div class="skills-list">Exploratory Data Analysis (EDA), Data Cleaning, KPI Dashboards, Statistical Aggregations</div>
+      </div>
+    </section>
+
+    <!-- Key Featured Projects -->
+    <section class="resume-section">
+      <h2 class="section-heading">Featured Projects</h2>
+
+      <!-- Project 1 -->
+      <div class="item-block">
+        <div class="item-header">
+          <div>
+            <span class="item-title">Hospital Data Analysis & Stay Patterns</span>
+            <span class="item-tech">[Python, Pandas, NumPy, Matplotlib]</span>
+          </div>
+          <span class="item-date">Active Project</span>
+        </div>
+        <ul class="item-bullets">
+          <li>Conducted data cleaning on inpatient admission records, addressing missing clinical attributes and outlier lengths of stay.</li>
+          <li>Performed exploratory data analysis to evaluate admission patterns, departmental bed utilization, and emergency surge intervals.</li>
+          <li>Generated visual distributions using Matplotlib and Seaborn to facilitate capacity planning insights.</li>
+        </ul>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="item-block">
+        <div class="item-header">
+          <div>
+            <span class="item-title">Stock Price Prediction & Moving Average Modeling</span>
+            <span class="item-tech">[Python, Pandas, Machine Learning, Scikit-Learn]</span>
+          </div>
+          <span class="item-date">In Progress</span>
+        </div>
+        <ul class="item-bullets">
+          <li>Extracted and cleaned historical equities time-series datasets, engineering 20-day & 50-day moving average indicators.</li>
+          <li>Explored machine learning regression models for baseline directional price forecasting while avoiding lookahead bias.</li>
+          <li>Visualized model predictions against actual market close valuations to quantify error variances.</li>
+        </ul>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="item-block">
+        <div class="item-header">
+          <div>
+            <span class="item-title">Sales Data Analysis & Executive Dashboard</span>
+            <span class="item-tech">[Power BI, Excel, SQL, Data Modeling]</span>
+          </div>
+          <span class="item-date">Interactive Showcase</span>
+        </div>
+        <ul class="item-bullets">
+          <li>Modeled multi-table retail transactional sales data utilizing Star Schema principles across customers, orders, and products.</li>
+          <li>Engineered dynamic DAX measures for Month-over-Month growth, profit margins, and cumulative revenue.</li>
+          <li>Constructed an interactive Power BI dashboard featuring dynamic slicers, regional maps, and category breakdowns.</li>
+        </ul>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="item-block">
+        <div class="item-header">
+          <div>
+            <span class="item-title">SQL Analytical Query Suite & Customer Segmentation</span>
+            <span class="item-tech">[SQL, MySQL, Relational Schemas]</span>
+          </div>
+          <span class="item-date">Completed</span>
+        </div>
+        <ul class="item-bullets">
+          <li>Wrote complex SQL queries implementing Common Table Expressions (CTEs), multi-table INNER/LEFT joins, and subqueries.</li>
+          <li>Applied analytical window functions (ROW_NUMBER, DENSE_RANK, SUM OVER PARTITION) to calculate customer retention cohorts.</li>
+          <li>Demonstrated data filtering, aggregation, and grouping optimizations on relational database schemas.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="resume-section">
+      <h2 class="section-heading">Education</h2>
+      <div class="edu-block">
+        <div>
+          <div class="edu-degree">Bachelor of Technology (B.Tech) - Computer Science & Engineering</div>
+          <div class="edu-school">School of Management Sciences (SMS), Lucknow [Editable Field]</div>
+        </div>
+        <div class="edu-year">2022 – 2026 (Expected)</div>
+      </div>
+      <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 4px;">
+        Core Coursework: Database Management Systems (DBMS), Data Structures, Python Programming, Applied Mathematics.
+      </p>
+    </section>
+  </div>
+
+</body>
+</html>
